@@ -6,27 +6,30 @@ Denne beskriver hvordan data flyter innad i systemet. Legg merke til at det ikke
 
 Vi har også laget en del tegninger for å vise hvordan data flyter på et mer detaljert plan:
 
-![Forklaring av dataflytelementer](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FProsessLegend.png?alt=media&token=5066f11a-9761-4e40-b23a-3a77363e8fe2)
+![Forklaring av dataflytelementer](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FProsessLegend.png?alt=media&token=6b4bb4ab-5045-4717-8478-085d54cf4a18)
 
 Dette er en forklaring på de forskjellige elementene som brukes i tegningene under. De bruker idéen bak Data Flow Diagram som utgangspunkt [DFD].
 
 # Autentiseringsprosess
-![Autentiseringsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FAutentiseringsprosess.png?alt=media&token=7cef8a14-85b5-47ce-9661-8bb1dde4fa92)
+![Autentiseringsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FAutentiseringsprosess.png?alt=media&token=304cd143-e091-49f7-bf7d-9afe00e89411)
 
 # Kartprosess
-![Kartprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FKartprosess.png?alt=media&token=1e8602e7-84a4-4db6-a99c-8370adea8a21)
+![Kartprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FKartprosess.png?alt=media&token=615c6764-8388-47c2-8b06-f44ed7cb1558)
 
-# Profilprosess
-![Profilprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FProfilprosess.png?alt=media&token=aca53783-0a7d-45f2-bab8-6657e82421c6)
+# Profilendringsprosess
+![Profilprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FProfilendringsprosess.png?alt=media&token=2152d501-5000-4985-82e9-8c5045f91d65)
 
 # Meldingsprosess
-![Meldingsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FMeldingsprosess.png?alt=media&token=bdec65a4-71e9-4a2d-a5e9-72318492fc1f)
+![Meldingsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FMeldingsprosess.png?alt=media&token=28f75e8e-57a8-4055-81c2-e1622643306b)
 
 # Matchingprosess
-![Matchingsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FMatchingprosess.png?alt=media&token=06b13776-f9e4-406e-a123-9de5f29050f4)
+![Matchingsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FLikeprosess.png?alt=media&token=4eabb689-8520-485c-b542-379e93245d44)
 
 # Handleprosess
-![Handleprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FHandleprosess.png?alt=media&token=f0bc85fe-0d08-49b7-8fc0-70f450eb8a06)
+![Handleprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FHandleprosess.png?alt=media&token=2c91fedc-be7e-407b-ae23-ded7e9c0fc1b)
+
+# Forespørselsprosess
+![Forespørselsprosess](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2Fprosesser%2FForesp%C3%B8rselsprosess.png?alt=media&token=8882d7a5-6703-48c2-8f46-a58574818fd7)
 
 # Kilder
 [DFD](https://www.visual-paradigm.com/guide/data-flow-diagram/what-is-data-flow-diagram/)
