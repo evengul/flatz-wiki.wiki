@@ -1,10 +1,8 @@
-Her er en oversikt over de to aktivitetene som skjer på frontend, og som beskriver flowen i applikasjonen. Om en heller ønsker en visuell fremstilling, kan en ta en titt på [navigasjonssiden](Navigasjon).
+Her er en oversikt over de to aktivitetene som skjer på frontend, og som beskriver flowen i applikasjonen. Om en heller ønsker en visuell fremstilling, kan en ta en titt på [navigasjonssiden](Navigasjon). Alle linjer uten piler er reversible navigasjonsaktiviteter, mens de andre kun går i pilens retning.
 
 Autentiseringsaktivitet:
 
-![Autentiseringsaktivitet](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FAutentiseringsaktivitet.png?alt=media&token=3d244f11-97ee-41eb-88b1-0f525cbb4010)
+![Autentiseringsaktivitet]https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FAutentiseringsflow.png?alt=media&token=0dada8a7-91a8-4b65-9da8-7751b93d1c8b)
 
 Hovedaktivitet:
-![Hovedaktivitet](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FHovedaktivitet.png?alt=media&token=423e010b-98fb-4cac-a385-aed0987b8ca6)
-
-Alle navigasjonsaktivitene er reversible, men det ble ansett som unødvendig å lage piler tilbake mellom alle komponenter.
+![Hovedaktivitet](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2FMainFlow.png?alt=media&token=46d7a4f4-93f5-4a0a-984c-09d85a014029)
