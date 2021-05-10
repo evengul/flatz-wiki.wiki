@@ -53,3 +53,17 @@ De forskjellige mulige triggere er:
 * onLike (Firestore): Om det eksisterer en like fra før, opprett en match og et meldingsrom.
 * onDislike (Firestore): Fjern lytterne fra tilhørende kartmarkører.
 * onBlock (Firestore): Fjerner eventuelle matches og muligheten for å matche igjen i fremtiden mellom to kollektiv
+
+**Admin-funksjoner**
+* addUserToCollective (HTTPS): Legg til en bruker i et kollektiv
+* removeUserFromCollective (HTTPS): Fjerner en bruker fra et kollektiv
+* createLikes (HTTPS): Lag en eller flere likes mellom kollektiv
+* deleteAllUsers (HTTPS): Sletter alle non-admin brukere
+* deleteUsers (HTTPS): Sletter utvalgte brukere
+* getAllCollectives (HTTPS): Henter alle kollektiv
+* getUsers (HTTPS): Henter alle brukere
+* requestAccess (HTTPS): Spør om tilgang til adminsiden
+* getAdminRequests (HTTPS): Henter alle forespørsler om å bli admins
+* answerRequest (HTTPS): Svar på en adminforespørsel
+* setCustomClaims (HTTPS): Setter custom claims for en bruker (admin eller kollektiv-id)
+* setDisabledUser (HTTPS): Disabler en bruker (forskjellig fra sletting fordi en slettet bruker kan lages på nytt, men en disabled bruker er utestengt)
