@@ -1,0 +1,1 @@
+[Her er en lenke til bacheloroppgaven relatert til dette prosjektet.](https://firebasestorage.googleapis.com/v0/b/flatz-60aa7.appspot.com/o/documentation%2F095.pdf?alt=media&token=8d6c57c4-45f8-4552-a89a-c4a6e22c3fde)
